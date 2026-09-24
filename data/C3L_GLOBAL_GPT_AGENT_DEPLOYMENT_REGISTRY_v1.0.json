@@ -11,40 +11,40 @@
       "version": "2.3g",
       "github": "greenscape2024/C3L_GPT_Organizator_2.3g",
       "drive": "MATERIALIZED_ARTIFACTS_PRESENT",
-      "configurator": "BINDING_OPEN",
+      "configurator": "BINDING_OPEN_UFDC_PLACEHOLDER_ONLY_IN_REPO_CONFIG",
       "runtime": "ACTIVE_REPORTED_NOT_FULLY_CONFIG_BOUND",
       "authority": "KEEP_BASELINE",
-      "status": "MATERIALIZED",
-      "action": "COMPLETE_CONFIGURATOR_RUNTIME_BINDING",
+      "status": "MATERIALIZED_CONFIG_BINDING_OPEN",
+      "action": "MATERIALIZE_AND_BIND_EXACT_CONFIGURATOR_INSTRUCTIONS_KNOWLEDGE_RUNTIME_VALIDATION_ROLLBACK",
       "priority": "P0"
     },
     {
-      "id": "AI_MISAONI_AGENT_2_1",
-      "name": "AI MISAONI AGENT 2.1",
-      "type": "AGENT_RUNTIME_REPO",
-      "version": "2.1",
+      "id": "AI_MISAONI_AGENT_2_3G",
+      "name": "AI MISAONI AGENT 2.3g",
+      "type": "AGENT_GOVERNANCE_CONTROL_FRAMEWORK",
+      "version": "2.3g",
       "github": "greenscape2024/AI_MISAONI_AGENT_2_1",
       "drive": "RELATED_EVIDENCE_PRESENT",
       "configurator": "NOT_PROVEN",
-      "runtime": "MATERIALIZED_REPO",
-      "authority": "KEEP_PENDING_LINEAGE_RECONCILIATION",
-      "status": "MATERIALIZED",
-      "action": "RESOLVE_2_1_TO_2_3G_TO_3_2G_PLUS_LINEAGE",
-      "priority": "P0"
+      "runtime": "GOVERNANCE_REPO_NOT_SOURCE_CODE_RUNTIME",
+      "authority": "CANONICAL_VERSION_AUTHORITY_FROM_REPO_README",
+      "status": "VERSION_AUTHORITY_RESOLVED_REPO_NAME_MISALIGNED",
+      "action": "RETAIN_2_3G_AS_ONLY_VALID_VERSION_AND_TREAT_2_1_REPO_NAME_AS_NON_AUTHORITY_IDENTIFIER",
+      "priority": "P0_RESOLVED_AUTHORITY"
     },
     {
       "id": "AI_MISAONI_AGENT_3_2G_PLUS",
       "name": "AI MISAONI AGENT 3.2g+",
-      "type": "AGENT_SUCCESSOR_REFERENCE",
+      "type": "UNVERIFIED_SUCCESSOR_REFERENCE",
       "version": "3.2g+",
       "github": "NOT_SEPARATELY_PROVEN",
       "drive": "REFERENCE_EVIDENCE_PRESENT",
       "configurator": "NOT_PROVEN",
       "runtime": "NOT_SEPARATELY_PROVEN",
-      "authority": "HOLD",
-      "status": "UNRESOLVED_LINEAGE",
-      "action": "PROVE_OR_DISPOSITION_AS_SUCCESSOR_OR_CONFIGURATION_LAYER",
-      "priority": "P0"
+      "authority": "NO_CURRENT_VERSION_AUTHORITY",
+      "status": "HOLD_CONFLICTS_WITH_CURRENT_2_3G_ONLY_VERSION_RULE_UNLESS_SUCCESSOR_AUTHORIZED",
+      "action": "DO_NOT_MATERIALIZE_OR_PROMOTE_WITHOUT_EXPLICIT_SUCCESSOR_AUTHORITY",
+      "priority": "HOLD"
     },
     {
       "id": "C3L_GPT_CONFIGURATOR_V1_1",
@@ -57,7 +57,7 @@
       "runtime": "NOT_PROVEN",
       "authority": "HOLD",
       "status": "MATERIALIZATION_UNPROVEN",
-      "action": "IDENTIFY_ACTUAL_CONFIGURATOR_AUTHORITY_AND_INSTANCES",
+      "action": "IDENTIFY_OR_MATERIALIZE_EXACT_CONFIGURATOR_AUTHORITY_AND_BIND_TO_GPT_ORGANIZATOR_2_3G",
       "priority": "P0"
     },
     {
@@ -139,18 +139,21 @@
       "drive": "EVIDENCE_LANE",
       "configurator": "N_A",
       "runtime": "BLOCKED",
-      "authority": "B1_UNRESOLVED",
+      "authority": "B1_AMD5_RULE_AUTHORITY_MATERIALIZATION_UNRESOLVED",
       "status": "HOLD",
-      "action": "OBTAIN_DIRECT_TARGET_EXECUTION_OR_NON_EXECUTION_EVIDENCE",
+      "action": "PHYSICAL_AMD5_MATERIALIZATION_THEN_LOCAL_SIZE_HASH_READBACK_THEN_FRESH_HASH_BOUND_EVIDENCE",
       "priority": "P0"
     }
   ],
   "global_gates": {
     "studio_r3_closure": "CLOSED",
-    "global_registry": "DEPLOYED_TO_GITHUB",
+    "global_registry": "DEPLOYED_TO_GITHUB_AND_GDRIVE",
     "runtime_promotion_authorized_by_registry": false,
+    "gpt_organizer_configurator_binding": "OPEN_PLACEHOLDER_DETECTED",
+    "mea_version_authority": "RESOLVED_2_3G_ONLY_VALID_VERSION",
+    "mea_3_2g_plus": "HOLD_NO_CURRENT_AUTHORITY",
     "r07_promotion": "HOLD",
-    "rt02_phase_b": "BLOCKED_BY_B1",
-    "primary_open_lane": "AUTHORITY_AND_CONFIGURATOR_BINDING_RECONCILIATION"
+    "rt02_phase_b": "BLOCKED_BY_B1_AMD5_RULE_AUTHORITY_MATERIALIZATION",
+    "primary_open_lane": "GPT_ORGANIZATOR_CONFIGURATOR_BINDING_AND_B1_DIRECT_EVIDENCE"
   }
 }
