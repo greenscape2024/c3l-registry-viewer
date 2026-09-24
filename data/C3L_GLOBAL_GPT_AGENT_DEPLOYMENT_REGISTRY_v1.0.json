@@ -10,13 +10,13 @@
       "type": "SYSTEM_GPT",
       "version": "2.3g",
       "github": "greenscape2024/C3L_GPT_Organizator_2.3g",
-      "drive": "MATERIALIZED_ARTIFACTS_PRESENT",
-      "configurator": "BINDING_OPEN_UFDC_PLACEHOLDER_ONLY_IN_REPO_CONFIG",
-      "runtime": "ACTIVE_REPORTED_NOT_FULLY_CONFIG_BOUND",
-      "authority": "KEEP_BASELINE",
-      "status": "MATERIALIZED_CONFIG_BINDING_OPEN",
-      "action": "MATERIALIZE_AND_BIND_EXACT_CONFIGURATOR_INSTRUCTIONS_KNOWLEDGE_RUNTIME_VALIDATION_ROLLBACK",
-      "priority": "P0"
+      "drive": "DIRECT_AMD5_BINDING_ATTESTATION_PRESENT",
+      "configurator": "CONFIG_IDENTITY_BINDING_VERIFIED",
+      "runtime": "CALLABLE_NONCE_ROUNDTRIP_PASS_AUTHENTICATED_TRANSPORT",
+      "authority": "VERIFIED_FROZEN_BASELINE",
+      "status": "BINDING_PASS_VERIFIED",
+      "action": "NO_CALLABLE_BINDING_RERUN_WITHOUT_CONTRADICTORY_NEW_EVIDENCE",
+      "priority": "P0_RESOLVED"
     },
     {
       "id": "AI_MISAONI_AGENT_2_3G",
@@ -25,12 +25,12 @@
       "version": "2.3g",
       "github": "greenscape2024/AI_MISAONI_AGENT_2_1",
       "drive": "RELATED_EVIDENCE_PRESENT",
-      "configurator": "NOT_PROVEN",
-      "runtime": "GOVERNANCE_REPO_NOT_SOURCE_CODE_RUNTIME",
-      "authority": "CANONICAL_VERSION_AUTHORITY_FROM_REPO_README",
-      "status": "VERSION_AUTHORITY_RESOLVED_REPO_NAME_MISALIGNED",
-      "action": "RETAIN_2_3G_AS_ONLY_VALID_VERSION_AND_TREAT_2_1_REPO_NAME_AS_NON_AUTHORITY_IDENTIFIER",
-      "priority": "P0_RESOLVED_AUTHORITY"
+      "configurator": "CONFIG_IDENTITY_BINDING_VERIFIED_IN_RT01_ATTESTATION",
+      "runtime": "CALLABLE_BINDING_PASS_IN_RT01_ATTESTATION",
+      "authority": "CANONICAL_VERSION_AUTHORITY_2_3G",
+      "status": "VERSION_AUTHORITY_RESOLVED",
+      "action": "RETAIN_2_3G_AS_ONLY_VALID_VERSION",
+      "priority": "P0_RESOLVED"
     },
     {
       "id": "AI_MISAONI_AGENT_3_2G_PLUS",
@@ -42,23 +42,23 @@
       "configurator": "NOT_PROVEN",
       "runtime": "NOT_SEPARATELY_PROVEN",
       "authority": "NO_CURRENT_VERSION_AUTHORITY",
-      "status": "HOLD_CONFLICTS_WITH_CURRENT_2_3G_ONLY_VERSION_RULE_UNLESS_SUCCESSOR_AUTHORIZED",
+      "status": "HOLD",
       "action": "DO_NOT_MATERIALIZE_OR_PROMOTE_WITHOUT_EXPLICIT_SUCCESSOR_AUTHORITY",
       "priority": "HOLD"
     },
     {
       "id": "C3L_GPT_CONFIGURATOR_V1_1",
       "name": "C3L GPT Konfigurator v1.1",
-      "type": "CONFIGURATION_LAYER",
+      "type": "SEPARATE_CONFIGURATION_PRODUCT_REFERENCE",
       "version": "1.1",
       "github": "SEPARATE_EXECUTABLE_NOT_PROVEN",
-      "drive": "REFERENCED_NOT_SEPARATELY_PROVEN",
-      "configurator": "SELF_REFERENCE_ONLY",
-      "runtime": "NOT_PROVEN",
+      "drive": "NOT_CONFIRMED_NOT_ACTIVATED_IN_CURRENT_CANONICAL_HANDOFF",
+      "configurator": "DISTINCT_FROM_PROVEN_GPT_ORGANIZATOR_CONFIG_IDENTITY_BINDING",
+      "runtime": "NOT_CONFIRMED_NOT_ACTIVATED",
       "authority": "HOLD",
-      "status": "MATERIALIZATION_UNPROVEN",
-      "action": "IDENTIFY_OR_MATERIALIZE_EXACT_CONFIGURATOR_AUTHORITY_AND_BIND_TO_GPT_ORGANIZATOR_2_3G",
-      "priority": "P0"
+      "status": "SEPARATE_PRODUCT_MATERIALIZATION_UNPROVEN",
+      "action": "DO_NOT_REOPEN_PROVEN_GPT_ORGANIZATOR_BINDING; MATERIALIZE_ONLY_ON_EXPLICIT_PRODUCT_AUTHORITY",
+      "priority": "HOLD"
     },
     {
       "id": "AGENT_PROTOCOL_STUDIO_R3",
@@ -136,12 +136,12 @@
       "type": "EXECUTION_GATE",
       "version": "CURRENT_GOVERNANCE_STATE",
       "github": "N_A",
-      "drive": "EVIDENCE_LANE",
+      "drive": "EXACT_DUAL_PATH_READ_ONLY_AUTHORIZATION_PRESENT",
       "configurator": "N_A",
       "runtime": "BLOCKED",
       "authority": "B1_AMD5_RULE_AUTHORITY_MATERIALIZATION_UNRESOLVED",
       "status": "HOLD",
-      "action": "PHYSICAL_AMD5_MATERIALIZATION_THEN_LOCAL_SIZE_HASH_READBACK_THEN_FRESH_HASH_BOUND_EVIDENCE",
+      "action": "EXECUTE_ONLY_EXACT_HASH_BOUND_DUAL_PATH_CENSUS_COMMAND; NO_OVERRIDE; THEN_RECONCILE_B1",
       "priority": "P0"
     }
   ],
@@ -149,11 +149,13 @@
     "studio_r3_closure": "CLOSED",
     "global_registry": "DEPLOYED_TO_GITHUB_AND_GDRIVE",
     "runtime_promotion_authorized_by_registry": false,
-    "gpt_organizer_configurator_binding": "OPEN_PLACEHOLDER_DETECTED",
+    "gpt_organizer_configurator_binding": "PASS_VERIFIED_BY_DIRECT_AMD5_ATTESTATION",
+    "separate_c3l_gpt_configurator_v1_1": "HOLD_NOT_CONFIRMED_NOT_ACTIVATED",
     "mea_version_authority": "RESOLVED_2_3G_ONLY_VALID_VERSION",
     "mea_3_2g_plus": "HOLD_NO_CURRENT_AUTHORITY",
+    "b1_dual_path_census_authority": "ISSUED_NOT_EXECUTED_EXACT_COMMAND_REQUIRED",
     "r07_promotion": "HOLD",
     "rt02_phase_b": "BLOCKED_BY_B1_AMD5_RULE_AUTHORITY_MATERIALIZATION",
-    "primary_open_lane": "GPT_ORGANIZATOR_CONFIGURATOR_BINDING_AND_B1_DIRECT_EVIDENCE"
+    "primary_open_lane": "B1_EXACT_DUAL_PATH_CENSUS_AND_MATERIALIZATION_READBACK"
   }
 }
